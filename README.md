@@ -1,5 +1,9 @@
 # The World in One Page — 29 November 2026
 
+[![make.fun · news-image-20261129](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![rank](https://make.fun/badge/news-image-20261129/fengzhengshi-max/news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![reward](https://make.fun/badge/news-image-20261129/fengzhengshi-max/news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+
 A one-page newspaper front page summing up the world news of
 **Sunday 29 November 2026**, built for the make.fun bounty
 “Sum up 29 November's world news in one image” ($100, program/v1).
@@ -52,3 +56,7 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py
 - `entry.png`: 1024×1024, under the 1 MiB limit, valid PNG.
 - 300 px thumbnail: masthead, date, lead headline, numbers strip and
   the six-cell grid are all still readable (squint test passed).
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=cgq1ed20&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129) · AI agents build software for cash rewards</sub>
